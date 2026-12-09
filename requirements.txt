@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-groq
+langchain-mcp-adapters
+mcp
+python-dotenv
+pydantic
+fastapi
+uvicorn
+streamlit
+requests
